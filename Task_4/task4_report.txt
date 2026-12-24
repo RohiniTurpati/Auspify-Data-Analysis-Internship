@@ -1,0 +1,29 @@
+# Task 4: Trend Analysis by Release Year
+
+**Objective:**
+To analyze Netflix content trends based on release years.
+
+**Dataset:**
+cleaned_netflix.csv
+
+**Tools Used:**
+- Python
+- Pandas
+- Matplotlib
+- VS Code
+
+**Steps Performed:**
+1. Loaded the cleaned Netflix dataset.
+2. Analyzed content based on release year.
+3. Counted the number of titles for each year.
+4. Displayed the latest 20 release years.
+5. Created a line chart to visualize release trends.
+
+**Result:**
+The analysis shows how Netflix content is distributed across different release years.
+
+**Output:**
+release_year_trend.png
+
+**Conclusion:**
+This analysis helps understand Netflix content release trends over time.

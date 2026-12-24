@@ -1,0 +1,27 @@
+# Task 1: Netflix Data Cleaning and Preparation
+
+**Objective:** To clean and prepare the Netflix dataset using Python and Pandas.
+
+**Dataset Details:**
+- Original Rows: 8,790
+- Original Columns: 10
+- Missing Values: 0
+- Duplicate Records: 0
+
+**Tools Used:**
+- Python
+- Pandas
+- VS Code
+
+**Steps Performed:**
+1. Loaded the Netflix dataset using Pandas.
+2. Checked missing values.
+3. Checked duplicate records.
+4. Removed extra whitespace from text columns.
+5. Saved the cleaned dataset as `cleaned_netflix.csv`.
+
+**Result:**
+
+The dataset was successfully cleaned and saved. The final dataset contains 8,790 rows and 10 columns.
+
+**Output:** `cleaned_netflix.csv`

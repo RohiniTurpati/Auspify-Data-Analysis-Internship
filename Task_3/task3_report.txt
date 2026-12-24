@@ -1,0 +1,30 @@
+# Task 3: Country-Wise Netflix Content Analysis
+
+**Objective:**
+To analyze Netflix content based on the countries and identify the top 10 countries with the highest number of titles.
+
+**Dataset:**
+Netflix Dataset (cleaned_netflix.csv)
+
+**Tools Used:**
+- Python
+- Pandas
+- Matplotlib
+- VS Code
+
+**Steps Performed:**
+1. Loaded the cleaned Netflix dataset.
+2. Removed rows with missing country values.
+3. Split multiple countries listed in a single row.
+4. Counted the number of titles for each country.
+5. Identified the top 10 countries.
+6. Created a horizontal bar chart.
+
+**Result:**
+The United States has the highest number of Netflix titles, followed by India and the United Kingdom.
+
+**Output:**
+country_wise_analysis.png
+
+**Conclusion:**
+This analysis helped identify the countries contributing the most content to Netflix.

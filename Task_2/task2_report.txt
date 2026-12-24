@@ -1,0 +1,27 @@
+# Task 2: Netflix Content Type Analysis Dashboard
+
+**Objective:** To analyze the distribution of Movies and TV Shows in the Netflix dataset.
+
+**Tools Used:**
+- Python
+- Pandas
+- Matplotlib
+- VS Code
+
+**Dataset Details:**
+- Total Titles: 8,790
+- Movies: 6,113 (69.69%)
+- TV Shows: 2,677 (30.31%)
+
+**Steps Performed:**
+1. Loaded the cleaned Netflix dataset.
+2. Counted Movies and TV Shows.
+3. Calculated their percentages.
+4. Created a bar chart using Matplotlib.
+5. Saved the chart as `content_type_analysis.png`.
+
+**Conclusion:**
+
+Movies represent 69.69% of the dataset, while TV Shows represent 30.31%. This shows that Movies are the majority of Netflix titles in this dataset.
+
+**Output:** `content_type_analysis.png
